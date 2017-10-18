@@ -1,0 +1,1 @@
+Allows to integrate new Factories into a complex.
