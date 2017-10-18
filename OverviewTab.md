@@ -9,7 +9,7 @@ The Production shows the comulated production capacity of all factories, if they
 The List to the left allows to configure every single Subfactory. At the bottom are two arrow-buttons. They allow to change the priority at which Subfactories can access the available resources. Higher in the list gives better acces to resources. Resources are given out in a first come, first serve manner. I usually choose to put the factory with the least dependants at top and put the depending factories below. So we might end up with this:
 ![](https://imgur.com/0TMECaB.jpg)
 This shows the next view: The ability to change a factories production capability, divided into classes from II - X. To increase the production capability you need to spend energy. 
-Incresing the Oil Mine to class IV and both scrap-metal-traders to class IX gives our complex the resources it needs:
+Incresing the Oil Mine to class IV and both scrap-metal-traders to class VIII gives our complex the resources it needs:
 ![](https://imgur.com/DOjQzXS.jpg)
 This completes the OverviewTab. 
 In the [[TradingTab]] you can configure stock limits and wich products will traded.
