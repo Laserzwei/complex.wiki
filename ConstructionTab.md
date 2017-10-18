@@ -14,5 +14,5 @@ This is where the advanced build options come in. These 3 sliders that can manua
 A look into the [[OverviewTab]] shows us that we are still missing Gold, Coal, Raw Oil and don't have enough scrap metal to satisfy the complexes needs:
 ![](https://imgur.com/U4HLEzy.jpg)
 So let's add some mines and another scrap Metal Trader:
-![Gold & Platin Mine (Yellow), Raw Oil Mine(Brown), Coal Mine (Dark Gray)](https://imgur.com/bRIaTuh)
+![Gold & Platin Mine (Yellow), Raw Oil Mine(Brown), Coal Mine (Dark Gray)](https://imgur.com/bRIaTuh.jpg)
 This concludes the construction Tab.
