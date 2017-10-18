@@ -1,0 +1,2 @@
+Change the name and title of your complex, transfer it between Alliances and set permissions over who can interact with which part of the complex.
+Also sell the complex to gain 70% of the factories construction cost back. This will disengage all productions on the station.
