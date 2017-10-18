@@ -10,6 +10,6 @@ The List to the left allows to configure every single Subfactory. At the bottom 
 ![](https://imgur.com/0TMECaB.jpg)
 This shows the next view: The ability to change a factories production capability, divided into classes from II - X. To increase the production capability you need to spend energy. 
 Incresing the Oil Mine to class IV and both scrap-metal-traders to class VIII gives our complex the resources it needs:
-![](https://imgur.com/DOjQzXS.jpg)
+![](https://imgur.com/mYZ1zAJ.jpg)
 This completes the OverviewTab. 
 In the [[TradingTab]] you can configure stock limits and wich products will traded.
