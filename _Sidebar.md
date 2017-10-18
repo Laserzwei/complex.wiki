@@ -1,10 +1,10 @@
 * [[Start your first Complex]]
 
-* [[menu]]:
-  * [[constructionTab]]:
-  * [[overviewTab]]:
-  * [[tradingTab]]:
-  * [[managementTab]]:
+* [[Menu]]:
+  * [[ConstructionTab]]:
+  * [[OverviewTab]]:
+  * [[TradingTab]]:
+  * [[ManagementTab]]:
 
-* [[more features]]
-* [[config]]
+* [[More features]]
+* [[Config]]
