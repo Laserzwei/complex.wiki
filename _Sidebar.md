@@ -5,3 +5,6 @@
   * [[overviewTab]]:
   * [[tradingTab]]:
   * [[managementTab]]:
+
+* [[more features]]
+* [[config]]
