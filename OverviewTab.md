@@ -12,4 +12,4 @@ This shows the next view: The ability to change a factories production capabilit
 Incresing the Oil Mine to class IV and both scrap-metal-traders to class IX gives our complex the resources it needs:
 ![](https://imgur.com/DOjQzXS.jpg)
 This completes the OverviewTab. 
-In the [[TradingTab]] you can configure stock limits and wich products wille traded.
+In the [[TradingTab]] you can configure stock limits and wich products will traded.
