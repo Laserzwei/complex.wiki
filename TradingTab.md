@@ -1,0 +1,1 @@
+Manage goods to be bought and sold here. Additionally set their Stock-Limits.
