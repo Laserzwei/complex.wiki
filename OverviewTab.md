@@ -1,0 +1,1 @@
+Gives an overview over all Goods produced by the complex.
