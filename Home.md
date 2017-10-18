@@ -1,4 +1,4 @@
 Welcome to the complex wiki!
 
-Where to start
+[Start your first complex](https://github.com/Laserzwei/complex/wiki/Start-your-first-complex)
 
